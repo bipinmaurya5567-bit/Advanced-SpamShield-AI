@@ -1,0 +1,10 @@
+venv/
+venv311/
+models/
+__pycache__/
+*.pkl
+*.h5
+*.keras
+*.db
+.env
+data/
